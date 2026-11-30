@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 13:03:45
+1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 14:03:40
 1144879;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1061967;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1138640;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
@@ -171,7 +171,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1144587;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1188843;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1213705;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
-1164046;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
+1164046;3519;0;1;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1139952;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1155487;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1148721;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
@@ -358,7 +358,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1218147;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1049471;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1024282;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
-1177567;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
+1177567;3519;0;1;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1148397;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1195214;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1186108;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
@@ -1064,7 +1064,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1031528;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1116477;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1154308;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
-1201996;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
+1201996;3569;0;1;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1058177;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1209605;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1159101;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
@@ -2328,7 +2328,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1032783;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1153344;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1032518;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
-1220352;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
+1220352;1738;0;1;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1137027;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1209605;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1220261;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
@@ -2826,7 +2826,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1204146;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
 1162444;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
 1042940;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
-1164046;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
+1164046;1062;0;1;Traga de volta;FANTA LAR PT 2L CX06;
 1180427;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1195921;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1030894;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;

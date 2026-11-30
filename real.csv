@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 09:03:50
+1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 10:03:36
 1144879;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1061967;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1138640;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
@@ -603,7 +603,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1184802;1062;1;0;Aumente a Família;FANTA LAR PT 2L CX06;
 1184853;1062;1;0;Aumente a Família;FANTA LAR PT 2L CX06;
 1210893;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;
-1225518;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;
+1225518;1062;0;1;Aumente a Família;FANTA LAR PT 2L CX06;
 1138077;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;
 1173979;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;
 1188002;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;

@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 10:03:36
+1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 11:03:36
 1144879;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1061967;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1138640;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
@@ -264,7 +264,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1217880;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1112635;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1213781;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
-1172746;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
+1172746;3519;0;1;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1088550;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1158951;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1050907;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
@@ -697,7 +697,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1075502;3633;1;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1061898;3633;1;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1215287;3633;1;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
-1075259;3633;0;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
+1075259;3633;0;1;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1153688;3633;0;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1207266;3633;1;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1195656;3633;0;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
@@ -2660,7 +2660,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1034449;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1202140;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1208789;2894;1;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
-1170778;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
+1170778;2894;0;1;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1101701;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1067859;2894;1;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1191598;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
@@ -2737,7 +2737,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1215766;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1185313;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1217681;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
-1215879;2169;0;0;Traga de volta;DV NEC UVA LT 290ML CX06;
+1215879;2169;0;1;Traga de volta;DV NEC UVA LT 290ML CX06;
 1027919;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1151020;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1202144;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
@@ -2946,7 +2946,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1147384;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
 1188843;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
 1142666;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
-1220292;3594;0;0;Traga de volta;KAPO UVA TP 200ML CX12;
+1220292;3594;0;1;Traga de volta;KAPO UVA TP 200ML CX12;
 1214925;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
 1190656;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
 1082442;3594;0;0;Traga de volta;KAPO UVA TP 200ML CX12;
@@ -3460,7 +3460,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1214245;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1065773;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1096630;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
-1081504;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
+1081504;3389;0;1;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1218851;3389;1;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1162947;3389;1;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1210428;3389;1;0;Aumente a Familia;DV FRUT CITRUS PT 1L;

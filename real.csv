@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 12:03:39
+1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 13:03:45
 1144879;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1061967;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1138640;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
@@ -1189,7 +1189,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1195403;3569;1;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1194929;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1200126;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
-1020820;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
+1020820;3569;0;1;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1217707;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1110703;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1214690;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;

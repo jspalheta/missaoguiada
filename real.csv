@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 17:30:25
+1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 18:03:14
 1144879;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1061967;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1138640;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
@@ -73,7 +73,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1224787;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1206377;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1134622;1555;1;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
-1078209;1555;0;1;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
+1078209;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1064153;1555;1;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1193842;1555;1;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1195077;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
@@ -171,7 +171,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1144587;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1188843;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1213705;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
-1164046;3519;0;1;Aumente a Família;COCA-COLA ZER LS 1L CX12;
+1164046;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1139952;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1155487;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1148721;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
@@ -204,7 +204,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1195987;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1224098;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1224099;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
-1219630;3519;0;1;Aumente a Família;COCA-COLA ZER LS 1L CX12;
+1219630;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1224326;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1187751;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1023806;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
@@ -264,7 +264,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1217880;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1112635;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1213781;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
-1172746;3519;0;1;Aumente a Família;COCA-COLA ZER LS 1L CX12;
+1172746;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1088550;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1158951;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1050907;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
@@ -308,7 +308,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1201209;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1226431;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1191603;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
-1221752;3519;0;1;Aumente a Família;COCA-COLA ZER LS 1L CX12;
+1221752;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1123002;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1157213;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1218437;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
@@ -358,7 +358,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1218147;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1049471;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1024282;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
-1177567;3519;0;1;Aumente a Família;COCA-COLA ZER LS 1L CX12;
+1177567;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1148397;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1195214;3519;0;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
 1186108;3519;1;0;Aumente a Família;COCA-COLA ZER LS 1L CX12;
@@ -603,7 +603,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1184802;1062;1;0;Aumente a Família;FANTA LAR PT 2L CX06;
 1184853;1062;1;0;Aumente a Família;FANTA LAR PT 2L CX06;
 1210893;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;
-1225518;1062;0;1;Aumente a Família;FANTA LAR PT 2L CX06;
+1225518;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;
 1138077;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;
 1173979;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;
 1188002;1062;0;0;Aumente a Família;FANTA LAR PT 2L CX06;
@@ -697,7 +697,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1075502;3633;1;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1061898;3633;1;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1215287;3633;1;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
-1075259;3633;0;1;Aumente a Família;POWERADE UVA PT 500ML CX06;
+1075259;3633;0;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1153688;3633;0;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1207266;3633;1;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
 1195656;3633;0;0;Aumente a Família;POWERADE UVA PT 500ML CX06;
@@ -819,7 +819,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1140291;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
 1026602;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
 1060547;2446;1;0;Aumente a Família;SPRITE LIM PT 2L CX06;
-1162495;2446;0;1;Aumente a Família;SPRITE LIM PT 2L CX06;
+1162495;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
 1205816;2446;1;0;Aumente a Família;SPRITE LIM PT 2L CX06;
 1111823;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
 1223667;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
@@ -918,7 +918,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1187972;3551;0;0;Aumente a Família;SPRITE LIM ZER MP LT 350ML CX06;
 1162337;3551;1;0;Aumente a Família;SPRITE LIM ZER MP LT 350ML CX06;
 1159145;3551;0;0;Aumente a Família;SPRITE LIM ZER MP LT 350ML CX06;
-1092496;3551;0;1;Aumente a Família;SPRITE LIM ZER MP LT 350ML CX06;
+1092496;3551;0;0;Aumente a Família;SPRITE LIM ZER MP LT 350ML CX06;
 1167381;3551;1;0;Aumente a Família;SPRITE LIM ZER MP LT 350ML CX06;
 1195344;3551;1;0;Aumente a Família;SPRITE LIM ZER MP LT 350ML CX06;
 1167815;3551;1;0;Aumente a Família;SPRITE LIM ZER MP LT 350ML CX06;
@@ -1064,7 +1064,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1031528;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1116477;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1154308;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
-1201996;3569;0;1;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
+1201996;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1058177;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1209605;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1159101;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
@@ -1189,7 +1189,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1195403;3569;1;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1194929;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1200126;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
-1020820;3569;0;1;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
+1020820;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1217707;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1110703;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1214690;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
@@ -1220,7 +1220,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1148159;3569;1;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1097380;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1131634;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
-1208672;3569;0;1;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
+1208672;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1143245;3569;1;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1213032;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1203656;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
@@ -1245,7 +1245,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1167003;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1172480;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1181369;3569;1;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
-1166151;3569;0;1;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
+1166151;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1180586;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1098397;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1170928;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
@@ -1258,7 +1258,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1214738;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1055989;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1076838;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
-1026250;3569;0;1;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
+1026250;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1079935;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1195356;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1167731;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
@@ -1372,7 +1372,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1209461;1004;0;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1225237;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1223397;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
-1213817;1004;0;1;Traga de volta;COCA-COLA KS 290ML CX24;
+1213817;1004;0;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1222555;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1214188;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1225263;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
@@ -1390,7 +1390,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1121992;1004;0;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1121936;1004;0;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1175668;1004;0;0;Traga de volta;COCA-COLA KS 290ML CX24;
-1198024;1004;0;1;Traga de volta;COCA-COLA KS 290ML CX24;
+1198024;1004;0;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1104494;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1085328;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1105142;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
@@ -1754,7 +1754,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1158559;1218;1;0;Traga de volta;COCA-COLA LT 350ML CX12;
 1222477;1218;0;0;Traga de volta;COCA-COLA LT 350ML CX12;
 1015114;1218;1;0;Traga de volta;COCA-COLA LT 350ML CX12;
-1221722;1218;0;1;Traga de volta;COCA-COLA LT 350ML CX12;
+1221722;1218;0;0;Traga de volta;COCA-COLA LT 350ML CX12;
 1208240;1218;1;0;Traga de volta;COCA-COLA LT 350ML CX12;
 1194925;1218;1;0;Traga de volta;COCA-COLA LT 350ML CX12;
 1140913;1218;1;0;Traga de volta;COCA-COLA LT 350ML CX12;
@@ -2100,7 +2100,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1152531;1194;1;0;Traga de volta;COCA-COLA PT 600ML CX12;
 1052372;1194;1;0;Traga de volta;COCA-COLA PT 600ML CX12;
 1192565;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
-1156669;1194;0;1;Traga de volta;COCA-COLA PT 600ML CX12;
+1156669;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
 1095951;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
 1196191;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
 1142367;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
@@ -2326,9 +2326,9 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1119131;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1225199;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1032783;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
-1153344;1738;0;1;Traga de volta;COCA-COLA ZER LT 350ML CX12;
+1153344;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1032518;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
-1220352;1738;0;1;Traga de volta;COCA-COLA ZER LT 350ML CX12;
+1220352;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1137027;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1209605;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1220261;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
@@ -2444,7 +2444,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1216355;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1079703;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1096630;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
-1048199;1738;0;1;Traga de volta;COCA-COLA ZER LT 350ML CX12;
+1048199;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1081504;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1162947;1738;1;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
 1196856;1738;0;0;Traga de volta;COCA-COLA ZER LT 350ML CX12;
@@ -2660,7 +2660,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1034449;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1202140;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1208789;2894;1;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
-1170778;2894;0;1;Traga de volta;DV NEC MANGA LT 290ML CX06;
+1170778;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1101701;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1067859;2894;1;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
 1191598;2894;0;0;Traga de volta;DV NEC MANGA LT 290ML CX06;
@@ -2724,7 +2724,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1216401;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1197455;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1186052;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
-1217370;2169;0;1;Traga de volta;DV NEC UVA LT 290ML CX06;
+1217370;2169;0;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1196135;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1075147;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1195617;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
@@ -2737,7 +2737,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1215766;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1185313;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1217681;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
-1215879;2169;0;1;Traga de volta;DV NEC UVA LT 290ML CX06;
+1215879;2169;0;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1027919;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1151020;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
 1202144;2169;1;0;Traga de volta;DV NEC UVA LT 290ML CX06;
@@ -2776,7 +2776,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1210017;1633;1;0;Traga de volta;DV NEC UVA TP 1L CX06;
 1134311;1633;1;0;Traga de volta;DV NEC UVA TP 1L CX06;
 1196819;1633;0;0;Traga de volta;DV NEC UVA TP 1L CX06;
-1223359;1633;0;1;Traga de volta;DV NEC UVA TP 1L CX06;
+1223359;1633;0;0;Traga de volta;DV NEC UVA TP 1L CX06;
 1216000;1633;0;0;Traga de volta;DV NEC UVA TP 1L CX06;
 1218395;1633;1;0;Traga de volta;DV NEC UVA TP 1L CX06;
 1011355;1633;1;0;Traga de volta;DV NEC UVA TP 1L CX06;
@@ -2826,7 +2826,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1204146;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
 1162444;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
 1042940;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
-1164046;1062;0;1;Traga de volta;FANTA LAR PT 2L CX06;
+1164046;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
 1180427;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1195921;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1030894;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
@@ -2844,7 +2844,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1143664;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1190012;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
 1222437;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
-1224855;1062;0;1;Traga de volta;FANTA LAR PT 2L CX06;
+1224855;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
 1110447;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1132634;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1215626;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
@@ -2946,7 +2946,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1147384;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
 1188843;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
 1142666;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
-1220292;3594;0;1;Traga de volta;KAPO UVA TP 200ML CX12;
+1220292;3594;0;0;Traga de volta;KAPO UVA TP 200ML CX12;
 1214925;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
 1190656;3594;1;0;Traga de volta;KAPO UVA TP 200ML CX12;
 1082442;3594;0;0;Traga de volta;KAPO UVA TP 200ML CX12;
@@ -3012,7 +3012,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1093502;3641;1;0;Traga de volta;POWERADE TAN PT 500ML CX06;
 1093503;3641;1;0;Traga de volta;POWERADE TAN PT 500ML CX06;
 1197201;3641;1;0;Traga de volta;POWERADE TAN PT 500ML CX06;
-1207598;3633;0;1;Traga de volta;POWERADE UVA PT 500ML CX06;
+1207598;3633;0;0;Traga de volta;POWERADE UVA PT 500ML CX06;
 1047800;3633;1;0;Traga de volta;POWERADE UVA PT 500ML CX06;
 1073996;3633;1;0;Traga de volta;POWERADE UVA PT 500ML CX06;
 1197337;3633;1;0;Traga de volta;POWERADE UVA PT 500ML CX06;
@@ -3131,7 +3131,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1175946;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1203822;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1172112;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
-1132381;2446;0;1;Traga de volta;SPRITE LIM PT 2L CX06;
+1132381;2446;0;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1179468;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1175408;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1087956;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
@@ -3150,7 +3150,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1172089;2446;0;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1197066;2446;0;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1012042;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
-1219459;2446;0;1;Traga de volta;SPRITE LIM PT 2L CX06;
+1219459;2446;0;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1206296;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1092710;2446;0;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1187596;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
@@ -3221,14 +3221,14 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1040966;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1175250;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1167458;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
-1137956;3387;0;0;Aumente a Familia;DV FRUT CITRUS PT 1,5L;
-1146194;3387;0;0;Aumente a Familia;DV FRUT CITRUS PT 1,5L;
+1137956;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
+1146194;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1192583;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
-1146195;3387;0;0;Aumente a Familia;DV FRUT CITRUS PT 1,5L;
+1146195;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1207976;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
-1220481;3387;0;0;Aumente a Familia;DV FRUT CITRUS PT 1,5L;
+1220481;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1154327;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
-1194439;3387;0;0;Aumente a Familia;DV FRUT CITRUS PT 1,5L;
+1194439;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1128852;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1186246;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1101971;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
@@ -3407,7 +3407,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1094370;2321;1;0;Aumente a Familia;DV FRUT LAR PT 1,5L;
 1108610;2321;1;0;Aumente a Familia;DV FRUT LAR PT 1,5L;
 1077375;2321;1;0;Aumente a Familia;DV FRUT LAR PT 1,5L;
-1190898;2321;0;1;Aumente a Familia;DV FRUT LAR PT 1,5L;
+1190898;2321;0;0;Aumente a Familia;DV FRUT LAR PT 1,5L;
 1172896;2321;1;0;Aumente a Familia;DV FRUT LAR PT 1,5L;
 1094464;2321;1;0;Aumente a Familia;DV FRUT LAR PT 1,5L;
 1223673;2321;0;0;Aumente a Familia;DV FRUT LAR PT 1,5L;
@@ -3460,7 +3460,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1214245;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1065773;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1096630;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
-1081504;3389;0;1;Aumente a Familia;DV FRUT CITRUS PT 1L;
+1081504;3389;0;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1218851;3389;1;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1162947;3389;1;0;Aumente a Familia;DV FRUT CITRUS PT 1L;
 1210428;3389;1;0;Aumente a Familia;DV FRUT CITRUS PT 1L;

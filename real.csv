@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 11:03:36
+1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 12:03:39
 1144879;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1061967;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1138640;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
@@ -819,7 +819,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1140291;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
 1026602;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
 1060547;2446;1;0;Aumente a Família;SPRITE LIM PT 2L CX06;
-1162495;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
+1162495;2446;0;1;Aumente a Família;SPRITE LIM PT 2L CX06;
 1205816;2446;1;0;Aumente a Família;SPRITE LIM PT 2L CX06;
 1111823;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
 1223667;2446;0;0;Aumente a Família;SPRITE LIM PT 2L CX06;
@@ -1220,7 +1220,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1148159;3569;1;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1097380;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1131634;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
-1208672;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
+1208672;3569;0;1;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1143245;3569;1;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1213032;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
 1203656;3569;0;0;Aumente a Família;SPRITE LIM ZER PT 2L CX06;
@@ -3131,7 +3131,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1175946;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1203822;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1172112;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
-1132381;2446;0;0;Traga de volta;SPRITE LIM PT 2L CX06;
+1132381;2446;0;1;Traga de volta;SPRITE LIM PT 2L CX06;
 1179468;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1175408;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;
 1087956;2446;1;0;Traga de volta;SPRITE LIM PT 2L CX06;

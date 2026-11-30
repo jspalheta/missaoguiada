@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 08:04:09
+1181143;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;30/11/2026 09:03:50
 1144879;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1061967;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
 1138640;1555;0;0;Aumente a Família;COCA-COLA ZER KS 290ML CX24;
@@ -1372,7 +1372,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1209461;1004;0;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1225237;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1223397;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
-1213817;1004;0;0;Traga de volta;COCA-COLA KS 290ML CX24;
+1213817;1004;0;1;Traga de volta;COCA-COLA KS 290ML CX24;
 1222555;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1214188;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
 1225263;1004;1;0;Traga de volta;COCA-COLA KS 290ML CX24;
@@ -2100,7 +2100,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1152531;1194;1;0;Traga de volta;COCA-COLA PT 600ML CX12;
 1052372;1194;1;0;Traga de volta;COCA-COLA PT 600ML CX12;
 1192565;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
-1156669;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
+1156669;1194;0;1;Traga de volta;COCA-COLA PT 600ML CX12;
 1095951;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
 1196191;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
 1142367;1194;0;0;Traga de volta;COCA-COLA PT 600ML CX12;
@@ -2844,7 +2844,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1143664;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1190012;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
 1222437;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
-1224855;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;
+1224855;1062;0;1;Traga de volta;FANTA LAR PT 2L CX06;
 1110447;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1132634;1062;1;0;Traga de volta;FANTA LAR PT 2L CX06;
 1215626;1062;0;0;Traga de volta;FANTA LAR PT 2L CX06;

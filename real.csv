@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1080365;1344;0;0;Aumente a Família;Fanta Lar Mp Lt 350ml Cx06;04/12/2026 12:03:35
+1080365;1344;0;0;Aumente a Família;Fanta Lar Mp Lt 350ml Cx06;04/12/2026 14:27:03
 1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1221026;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1155148;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
@@ -170,7 +170,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1173532;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
 1209126;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1191556;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
-1167501;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
+1167501;1633;0;1;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1090794;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
 1135659;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
 1203813;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
@@ -534,7 +534,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1012137;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1112652;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1091661;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
-1116140;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
+1116140;1220;0;1;Aumente a Família;Fanta Lar Lt 350ml Cx12;
 1215943;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
 1122720;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1103962;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
@@ -1254,7 +1254,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1181404;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1222953;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1044929;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
-1220443;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
+1220443;1062;0;1;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1184666;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1086102;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1130215;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
@@ -1844,7 +1844,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1211964;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1224801;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1226001;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
-1181832;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
+1181832;1062;0;1;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1222719;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1117879;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1212803;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
@@ -2504,8 +2504,8 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1184028;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1154633;3592;0;1;Traga de Volta;Coca-Cola Mp Lt 220ml Cx12;
 1225086;1004;1;0;Traga de Volta;Coca-Cola Ks 290ml Cx24;
-1150366;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
-1150994;3076;0;0;Traga de Volta;Coca-Cola Ls 1l Cx12;
+1150366;3072;0;1;Traga de Volta;Coca-Cola Pt 2l Cx06;
+1150994;3076;0;1;Traga de Volta;Coca-Cola Ls 1l Cx12;
 1090794;1002;0;0;Traga de Volta;Coca-Cola Bg 18l Un;
 1218645;3571;0;0;Traga de Volta;Fanta Lar Zero Pt 2l Cx06;
 1226052;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
@@ -2536,7 +2536,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1200274;1218;0;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
 1223523;2290;0;0;Traga de Volta;Coca-Cola Pt 200ml Cx12;
 1183215;2872;0;0;Traga de Volta;Coca-Cola Pt 1l Cx06;
-1178352;3076;0;0;Traga de Volta;Coca-Cola Ls 1l Cx12;
+1178352;3076;0;1;Traga de Volta;Coca-Cola Ls 1l Cx12;
 1215159;1062;0;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1150007;1004;0;0;Traga de Volta;Coca-Cola Ks 290ml Cx24;
 1216970;2290;0;0;Traga de Volta;Coca-Cola Pt 200ml Cx12;
@@ -2894,7 +2894,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1113702;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1119451;1194;1;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
 1221044;2446;0;0;Traga de Volta;Sprite Lim Pt 2l Cx06;
-1219178;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
+1219178;3072;0;1;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1215809;1633;0;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
 1163268;2789;0;0;Traga de Volta;Coca-Cola Zer Pt 1l Cx06;
 1179401;2506;0;0;Traga de Volta;Coca-Cola Zer Rp 2l Cx12;
@@ -3045,7 +3045,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1078656;3076;0;0;Traga de Volta;Coca-Cola Ls 1l Cx12;
 1224966;3571;0;0;Traga de Volta;Fanta Lar Zero Pt 2l Cx06;
 1130607;2524;0;0;Traga de Volta;Schw Citrus Pt 1,5l Cx06;
-1135013;1004;0;0;Traga de Volta;Coca-Cola Ks 290ml Cx24;
+1135013;1004;0;1;Traga de Volta;Coca-Cola Ks 290ml Cx24;
 1222036;1194;0;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
 1147253;1326;0;0;Traga de Volta;Coca-Cola Orig Pt 1,5l Cx06;
 1153890;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
@@ -3788,7 +3788,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1222740;1194;0;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
 1190096;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1123564;2290;0;0;Traga de Volta;Coca-Cola Pt 200ml Cx12;
-1150741;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
+1150741;1510;0;1;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
 1184716;1633;0;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
 1211560;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1150584;1004;0;0;Traga de Volta;Coca-Cola Ks 290ml Cx24;
@@ -4193,7 +4193,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1173996;1062;0;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1221752;1062;0;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1188693;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
-1060627;2161;0;0;Traga de Volta;Dv Nec Pes Lt 290ml Cx06;
+1060627;2161;0;1;Traga de Volta;Dv Nec Pes Lt 290ml Cx06;
 1214968;2872;0;0;Traga de Volta;Coca-Cola Pt 1l Cx06;
 1216543;1062;0;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1213054;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
@@ -4472,7 +4472,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1162957;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1153959;1218;0;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
 1171924;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
-1223268;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
+1223268;1738;0;1;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1189743;1062;0;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1103745;1004;0;0;Traga de Volta;Coca-Cola Ks 290ml Cx24;
 1164021;1511;0;0;Traga de Volta;Coca-Cola Zer Pt 600ml Cx12;
@@ -4540,7 +4540,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1186346;2323;0;0;Traga de Volta;Dv Frut Uva Pt 1,5l Cx06;
 1187567;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
 1138792;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
-1027820;2446;0;0;Traga de Volta;Sprite Lim Pt 2l Cx06;
+1027820;2446;0;1;Traga de Volta;Sprite Lim Pt 2l Cx06;
 1127781;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
 1179110;1633;0;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
 1095574;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
@@ -4753,7 +4753,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1139327;2789;0;0;Traga de Volta;Coca-Cola Zer Pt 1l Cx06;
 1167738;1510;1;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
 1138141;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
-1088810;1220;0;0;Traga de Volta;Fanta Lar Lt 350ml Cx12;
+1088810;1220;0;1;Traga de Volta;Fanta Lar Lt 350ml Cx12;
 1218277;1218;0;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
 1147907;2185;0;0;Traga de Volta;Fanta Gua Pt 2l Cx06;
 1218112;2898;0;0;Traga de Volta;Dv Nec Abcx Tp 1l Cx06;
@@ -5354,7 +5354,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1222089;1062;0;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1220868;1218;0;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
 1220059;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
-1217307;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
+1217307;1262;0;1;Traga de Volta;Kuat Gua Pt 2l Cx06;
 1219381;2317;0;0;Traga de Volta;Dv Nec Caju S/A Tp 1l Cx06;
 1125475;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1186385;1218;0;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
@@ -5614,7 +5614,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1221681;3567;0;0;Traga de Volta;Kuat Gua Zer Pt 2l Cx06;
 1197399;1218;0;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
 1143545;2446;0;0;Traga de Volta;Sprite Lim Pt 2l Cx06;
-1102519;3076;0;0;Traga de Volta;Coca-Cola Ls 1l Cx12;
+1102519;3076;0;1;Traga de Volta;Coca-Cola Ls 1l Cx12;
 1225116;2317;0;0;Traga de Volta;Dv Nec Caju S/A Tp 1l Cx06;
 1047040;1004;0;0;Traga de Volta;Coca-Cola Ks 290ml Cx24;
 1043316;1633;0;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
@@ -5703,7 +5703,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1127796;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
 1051277;2730;0;0;Traga de Volta;Coca-Cola Pt 2,5l Cx06;
 1222363;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
-1222074;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
+1222074;1738;0;1;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1146974;1630;0;0;Traga de Volta;Dv Nec Pes Tp 1l Cx06;
 1148520;1630;0;0;Traga de Volta;Dv Nec Pes Tp 1l Cx06;
 1152903;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
@@ -5865,7 +5865,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1093446;1344;0;0;Traga de Volta;Fanta Lar Mp Lt 350ml Cx06;
 1217141;1326;0;0;Traga de Volta;Coca-Cola Orig Pt 1,5l Cx06;
 1171429;2872;0;0;Traga de Volta;Coca-Cola Pt 1l Cx06;
-1205267;3076;0;0;Traga de Volta;Coca-Cola Ls 1l Cx12;
+1205267;3076;0;1;Traga de Volta;Coca-Cola Ls 1l Cx12;
 1087517;1218;0;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
 1199624;3631;0;0;Traga de Volta;Powerade Mix Pt 500ml Cx06;
 1054846;2323;0;0;Traga de Volta;Dv Frut Uva Pt 1,5l Cx06;

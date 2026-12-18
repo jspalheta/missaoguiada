@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1080365;1344;0;0;Aumente a Família;Fanta Lar Mp Lt 350ml Cx06;18/12/2026 15:00:05
+1080365;1344;0;0;Aumente a Família;Fanta Lar Mp Lt 350ml Cx06;18/12/2026 16:56:49
 1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1221026;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1155148;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
@@ -144,7 +144,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1179535;2169;1;0;Aumente a Família;Dv Nec Uva Lt 290ml Cx06;
 1142280;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1062258;1220;1;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
-1149131;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
+1149131;1633;0;1;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1027876;1633;1;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1201624;1633;1;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1189978;1220;1;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
@@ -1909,9 +1909,9 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1218003;2534;0;0;Traga de Volta;Sprite Lim Pt 200ml Cx12;
 1223139;1062;1;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1080365;2872;0;0;Traga de Volta;Coca-Cola Pt 1l Cx06;
-1114972;1630;0;0;Traga de Volta;Dv Nec Pes Tp 1l Cx06;
+1114972;1630;0;1;Traga de Volta;Dv Nec Pes Tp 1l Cx06;
 1114972;2321;0;0;Traga de Volta;Dv Frut Lar Pt 1,5l Cx06;
-1114972;1635;0;0;Traga de Volta;Dv Nec Lar Tp 1l Cx06;
+1114972;1635;0;1;Traga de Volta;Dv Nec Lar Tp 1l Cx06;
 1072085;3641;0;0;Traga de Volta;Powerade Tan Pt 500ml Cx06;
 1218003;2327;0;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
 1223139;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
@@ -2312,7 +2312,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1170624;1194;0;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
 1086297;2323;1;0;Traga de Volta;Dv Frut Uva Pt 1,5l Cx06;
 1218983;3567;1;0;Traga de Volta;Kuat Gua Zer Pt 2l Cx06;
-1125918;2323;0;0;Traga de Volta;Dv Frut Uva Pt 1,5l Cx06;
+1125918;2323;0;1;Traga de Volta;Dv Frut Uva Pt 1,5l Cx06;
 1148725;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1035157;1194;1;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
 1206551;2290;1;0;Traga de Volta;Coca-Cola Pt 200ml Cx12;
@@ -2369,7 +2369,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1187450;1510;1;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
 1180899;1326;1;0;Traga de Volta;Coca-Cola Orig Pt 1,5l Cx06;
 1191972;2321;1;0;Traga de Volta;Dv Frut Lar Pt 1,5l Cx06;
-1194952;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
+1194952;1262;0;1;Traga de Volta;Kuat Gua Pt 2l Cx06;
 1198508;1128;1;0;Traga de Volta;Coca-Cola Mp Lt 350ml Cx6;
 1202666;1062;1;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1208444;1062;0;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
@@ -2508,7 +2508,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1150994;3076;1;0;Traga de Volta;Coca-Cola Ls 1l Cx12;
 1090794;1002;1;0;Traga de Volta;Coca-Cola Bg 18l Un;
 1218645;3571;0;0;Traga de Volta;Fanta Lar Zero Pt 2l Cx06;
-1226052;3072;0;1;Traga de Volta;Coca-Cola Pt 2l Cx06;
+1226052;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1216179;2872;1;0;Traga de Volta;Coca-Cola Pt 1l Cx06;
 1127641;2321;1;0;Traga de Volta;Dv Frut Lar Pt 1,5l Cx06;
 1182056;3569;1;0;Traga de Volta;Sprite Lim Zer Pt 2l Cx06;
@@ -2705,7 +2705,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1068602;1194;0;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
 1089779;1004;0;0;Traga de Volta;Coca-Cola Ks 290ml Cx24;
 1203664;2506;0;0;Traga de Volta;Coca-Cola Zer Rp 2l Cx12;
-1222868;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
+1222868;1510;0;1;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
 1155331;1004;0;0;Traga de Volta;Coca-Cola Ks 290ml Cx24;
 1180255;3631;0;0;Traga de Volta;Powerade Mix Pt 500ml Cx06;
 1169061;1062;0;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
@@ -3336,7 +3336,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1031909;1326;1;0;Traga de Volta;Coca-Cola Orig Pt 1,5l Cx06;
 1218519;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1218879;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
-1164062;3569;0;0;Traga de Volta;Sprite Lim Zer Pt 2l Cx06;
+1164062;3569;0;1;Traga de Volta;Sprite Lim Zer Pt 2l Cx06;
 1163354;1510;1;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
 1191905;1738;1;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1115495;1194;1;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
@@ -3776,7 +3776,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1158732;3072;1;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1151415;3594;1;0;Traga de Volta;Kapo Uva Tp 200ml Cx12;
 1145362;1218;1;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
-1194236;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
+1194236;1510;0;1;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
 1119973;1194;1;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
 1189240;2789;1;0;Traga de Volta;Coca-Cola Zer Pt 1l Cx06;
 1213662;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
@@ -3813,7 +3813,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1182488;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1207479;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1113654;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
-1181908;3571;0;0;Traga de Volta;Fanta Lar Zero Pt 2l Cx06;
+1181908;3571;0;1;Traga de Volta;Fanta Lar Zero Pt 2l Cx06;
 1219359;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1226093;1220;0;0;Traga de Volta;Fanta Lar Lt 350ml Cx12;
 1210900;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
@@ -4143,7 +4143,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1218100;1633;1;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
 1216021;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1179838;2789;1;0;Traga de Volta;Coca-Cola Zer Pt 1l Cx06;
-1168272;3571;0;0;Traga de Volta;Fanta Lar Zero Pt 2l Cx06;
+1168272;3571;0;1;Traga de Volta;Fanta Lar Zero Pt 2l Cx06;
 1121967;1218;0;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
 1155655;1062;0;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1201209;1218;1;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
@@ -4535,7 +4535,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1110896;1738;1;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1145229;1633;1;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
 1187271;1326;0;0;Traga de Volta;Coca-Cola Orig Pt 1,5l Cx06;
-1196579;2321;0;0;Traga de Volta;Dv Frut Lar Pt 1,5l Cx06;
+1196579;2321;0;1;Traga de Volta;Dv Frut Lar Pt 1,5l Cx06;
 1197203;2872;0;0;Traga de Volta;Coca-Cola Pt 1l Cx06;
 1186346;2323;1;0;Traga de Volta;Dv Frut Uva Pt 1,5l Cx06;
 1187567;1262;1;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
@@ -5025,7 +5025,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1077921;1633;0;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
 1022217;2789;1;0;Traga de Volta;Coca-Cola Zer Pt 1l Cx06;
 1074214;1062;1;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
-1192414;2323;0;0;Traga de Volta;Dv Frut Uva Pt 1,5l Cx06;
+1192414;2323;0;1;Traga de Volta;Dv Frut Uva Pt 1,5l Cx06;
 1020896;1194;1;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
 1024956;1080;1;0;Traga de Volta;Fanta Uva Pt 2l Cx06;
 1085223;2323;1;0;Traga de Volta;Dv Frut Uva Pt 1,5l Cx06;
@@ -5244,7 +5244,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1205958;2801;1;0;Traga de Volta;Ades Orig Tp 1l Cx06;
 1205954;2588;1;0;Traga de Volta;Sprite Lim Fresh Pt 510ml Cx12;
 1184655;2588;1;0;Traga de Volta;Sprite Lim Fresh Pt 510ml Cx12;
-1183742;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1183742;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1205956;3659;0;0;Traga de Volta;Kuat Gua Zer Lt 350ml Cx06;
 1184428;3641;0;0;Traga de Volta;Powerade Tan Pt 500ml Cx06;
 1026722;3523;0;0;Traga de Volta;Absolut Sprite Lt 269ml Cx06;
@@ -5909,7 +5909,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1057370;2327;0;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
 1059039;2843;1;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1208218;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
-1089350;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1089350;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1058075;2327;1;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
 1226522;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1087956;2327;1;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
@@ -5920,7 +5920,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1077960;3600;0;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
 1060199;3600;0;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
 1083808;3052;0;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
-1057371;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1057371;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1026704;3600;1;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
 1057370;3052;0;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
 1225076;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
@@ -5933,15 +5933,15 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1210714;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
 1210713;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
 1210712;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
-1146195;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
-1146194;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1146195;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
+1146194;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1137958;2327;0;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
-1204350;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1204350;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1192583;2327;0;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
 1171718;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1162460;3239;1;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1137956;3600;0;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
-1194439;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1194439;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1177699;2843;1;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1154327;3239;1;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1166210;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
@@ -5954,7 +5954,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1210716;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1210713;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1146194;2327;0;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
-1137958;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1137958;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1171718;3600;0;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
 1137956;2327;0;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
 1210712;3600;0;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
@@ -5971,7 +5971,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1104062;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1105527;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1104072;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
-1122920;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1122920;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1104069;3052;0;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
 1104064;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1104067;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
@@ -6007,7 +6007,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1158439;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1177255;3239;1;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1158439;3052;0;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
-1177255;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1177255;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1057996;3052;1;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
 1032188;3239;1;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1032879;3600;0;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
@@ -6017,7 +6017,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1057996;3671;0;0;Traga de Volta;Dv Nec Abcx-Tan Tp 1l Cx06;
 1032188;3600;0;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
 1032879;3052;1;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
-1058222;3653;1;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1058222;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1103848;3600;0;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
 1183095;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1215554;3671;0;0;Traga de Volta;Dv Nec Abcx-Tan Tp 1l Cx06;
@@ -6038,31 +6038,31 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1151824;3671;1;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
 1148576;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
 1148418;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
-1093503;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
-1046884;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
-1093504;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1093503;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
+1046884;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
+1093504;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1110627;3052;1;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
-1148418;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1148418;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1093502;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1123236;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
-1142919;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
-1057422;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1142919;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
+1057422;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1046884;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1093504;2843;1;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1175192;3239;1;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1197201;2843;1;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1110627;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1093503;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
-1093502;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1093502;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1151824;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
-1148576;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
-1221909;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
-1156453;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1148576;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
+1221909;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
+1156453;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1197201;3052;1;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
 1175192;3052;1;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
-1151824;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
-1110627;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
-1197201;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1151824;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
+1110627;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
+1197201;2169;0;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1208322;3671;1;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
 1204338;2884;1;0;Aumente a Família;Dv Nec Pes Tp 200ml Cx18;
 1196994;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
@@ -6087,12 +6087,12 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1196994;2843;1;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1186919;3239;1;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1115193;3239;0;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
-1033465;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1033465;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1048789;3052;0;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;
 1204338;3600;1;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
 1072773;2327;0;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
 1215508;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
-1151673;3653;0;0;Traga de Volta;Dv Limonada Class Lt 290ml Cx06;
+1151673;2169;1;0;Traga de Volta;Dv Nec Uva Lt 290ml Cx06;
 1192312;2327;1;0;Traga de Volta;Dv Frut Uva Pt 450ml Cx06;
 1171212;3239;1;0;Traga de Volta;Ice Tea Lim Pt 1,5l Cx06;
 1186919;3052;0;0;Traga de Volta;Ice Tea Pes Pt 300ml Cx12;

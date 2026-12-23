@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;23/12/2026 12:09:11
+1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;23/12/2026 13:30:23
 1221026;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1155148;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1222930;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
@@ -6062,7 +6062,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1171212;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
 1163305;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
 1151673;3671;1;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
-1135758;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
+1135758;3671;0;1;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
 1115193;3671;0;0;Aumente a Família;Dv Nec Abcx-Tan Tp 1l Cx06;
 1031130;2843;0;0;Traga de Volta;Schw Ton Zer Lt 350ml Cx06;
 1031111;3600;1;0;Traga de Volta;Kapo Abcx Tp 200ml Cx12;
@@ -6265,7 +6265,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1079024;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1219357;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1193535;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
-1128620;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
+1128620;ORIGEM B2B;1;1;Digital · pedido no BandToGo;Pedido no BandToGo;
 1108774;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1086900;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1089029;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
@@ -6558,7 +6558,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1209026;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1095921;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1092732;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
-1112504;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
+1112504;ORIGEM B2B;1;1;Digital · pedido no BandToGo;Pedido no BandToGo;
 1133285;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1093183;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1216728;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;

@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;28/12/2026 16:44:39
+1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;28/12/2026 17:17:49
 1221026;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1155148;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1222930;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
@@ -959,7 +959,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1139720;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
 1222570;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
 1225675;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
-1075891;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
+1075891;1633;0;1;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1117085;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1184720;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1203539;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
@@ -1268,7 +1268,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1203966;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1188436;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1223020;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
-1175007;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
+1175007;1062;0;1;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1156632;1062;1;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1186242;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1200417;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
@@ -1630,7 +1630,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1196151;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1185944;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1200894;1062;1;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
-1085245;1062;0;0;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
+1085245;1062;0;1;Mesa de Fim de Ano;Fanta Lar Pt 2l Cx06;
 1194683;1262;1;0;Mesa de Fim de Ano;Kuat Gua Pt 2l Cx06;
 1125888;1262;1;0;Mesa de Fim de Ano;Kuat Gua Pt 2l Cx06;
 1185437;1262;0;0;Mesa de Fim de Ano;Kuat Gua Pt 2l Cx06;
@@ -2217,7 +2217,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1203635;1738;1;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1156651;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
 1045637;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
-1215310;3594;0;0;Traga de Volta;Kapo Uva Tp 200ml Cx12;
+1215310;3594;0;1;Traga de Volta;Kapo Uva Tp 200ml Cx12;
 1025686;1633;1;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
 1022011;2872;1;0;Traga de Volta;Coca-Cola Pt 1l Cx06;
 1180451;1633;0;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
@@ -2587,7 +2587,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1181014;1062;1;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1214588;3072;1;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1096747;1218;1;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
-1056859;1004;0;0;Traga de Volta;Coca-Cola Ks 290ml Cx24;
+1056859;1004;0;1;Traga de Volta;Coca-Cola Ks 290ml Cx24;
 1215424;3076;0;0;Traga de Volta;Coca-Cola Ls 1l Cx12;
 1187559;3076;1;0;Traga de Volta;Coca-Cola Ls 1l Cx12;
 1140815;1462;0;0;Traga de Volta;Coca-Cola Ns 200ml Cx24;
@@ -2788,7 +2788,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1224839;2872;1;0;Traga de Volta;Coca-Cola Pt 1l Cx06;
 1224997;3072;1;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1191960;3072;1;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
-1221208;3072;0;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
+1221208;3072;0;1;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1124057;3072;1;0;Traga de Volta;Coca-Cola Pt 2l Cx06;
 1219608;1510;1;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
 1172089;2446;0;0;Traga de Volta;Sprite Lim Pt 2l Cx06;
@@ -3302,7 +3302,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1177555;1326;0;0;Traga de Volta;Coca-Cola Orig Pt 1,5l Cx06;
 1090906;1511;1;0;Traga de Volta;Coca-Cola Zer Pt 600ml Cx12;
 1074047;1738;0;0;Traga de Volta;Coca-Cola Zer Lt 350ml Cx12;
-1164674;1218;0;0;Traga de Volta;Coca-Cola Lt 350ml Cx12;
+1164674;1218;0;1;Traga de Volta;Coca-Cola Lt 350ml Cx12;
 1031977;1062;1;0;Traga de Volta;Fanta Lar Pt 2l Cx06;
 1088801;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
 1199981;1326;0;0;Traga de Volta;Coca-Cola Orig Pt 1,5l Cx06;
@@ -4039,7 +4039,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1213078;3569;0;0;Traga de Volta;Sprite Lim Zer Pt 2l Cx06;
 1222588;1510;0;0;Traga de Volta;Coca-Cola Zer Pt 2l Cx06;
 1188053;1194;0;0;Traga de Volta;Coca-Cola Pt 600ml Cx12;
-1158377;1262;0;0;Traga de Volta;Kuat Gua Pt 2l Cx06;
+1158377;1262;0;1;Traga de Volta;Kuat Gua Pt 2l Cx06;
 1097777;1511;0;0;Traga de Volta;Coca-Cola Zer Pt 600ml Cx12;
 1123189;3539;1;0;Traga de Volta;Coca-Cola Zer Mp Lt 220ml Cx12;
 1207477;1633;0;0;Traga de Volta;Dv Nec Uva Tp 1l Cx06;
@@ -6547,10 +6547,10 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1167423;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1197623;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1220142;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
-1149078;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
+1149078;ORIGEM B2B;0;1;Digital · pedido no BandToGo;Pedido no BandToGo;
 1212547;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1137521;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
-1160543;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
+1160543;ORIGEM B2B;0;1;Digital · pedido no BandToGo;Pedido no BandToGo;
 1014724;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1152635;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1136152;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
@@ -6626,7 +6626,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1121658;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1207697;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1134350;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
-1216067;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
+1216067;ORIGEM B2B;1;1;Digital · pedido no BandToGo;Pedido no BandToGo;
 1089783;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1188393;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1121228;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
@@ -6674,7 +6674,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1152316;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1135203;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1221704;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
-1152458;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
+1152458;ORIGEM B2B;1;1;Digital · pedido no BandToGo;Pedido no BandToGo;
 1085266;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1166768;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1200184;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;

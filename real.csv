@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;29/12/2026 12:09:00
+1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;29/12/2026 13:42:12
 1221026;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1155148;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1222930;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
@@ -6133,7 +6133,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1167754;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1159005;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1211138;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
-1131176;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
+1131176;ORIGEM B2B;1;1;Digital · pedido no BandToGo;Pedido no BandToGo;
 1151975;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1171755;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1222524;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
@@ -6301,7 +6301,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1182394;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1073159;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1188123;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
-1113752;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
+1113752;ORIGEM B2B;1;1;Digital · pedido no BandToGo;Pedido no BandToGo;
 1137191;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1205904;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1189016;ORIGEM B2B;1;1;Digital · pedido no BandToGo;Pedido no BandToGo;

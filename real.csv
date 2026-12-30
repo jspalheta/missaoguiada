@@ -1,5 +1,5 @@
 codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atualizado_em
-1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;30/12/2026 09:37:00
+1163136;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;30/12/2026 10:13:43
 1221026;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1155148;1633;0;0;Aumente a Família;Dv Nec Uva Tp 1l Cx06;
 1222930;1220;0;0;Aumente a Família;Fanta Lar Lt 350ml Cx12;
@@ -6780,7 +6780,7 @@ codigo_cliente;cod_produto;realizado_ate_ontem;online;nome_da_missao;produto;atu
 1189601;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1014177;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1170170;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
-1202235;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
+1202235;ORIGEM B2B;0;1;Digital · pedido no BandToGo;Pedido no BandToGo;
 1065976;ORIGEM B2B;0;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1216981;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
 1162995;ORIGEM B2B;1;0;Digital · pedido no BandToGo;Pedido no BandToGo;
